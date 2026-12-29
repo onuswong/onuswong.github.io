@@ -24,8 +24,8 @@ export const portfolioData: PortfolioData = {
     },
     githubUrl: 'https://github.com/onuswong',
     githubLabel: 'github.com/onuswong',
-    linkedinUrl: 'https://hk.linkedin.com/in/onus-wong-pui-him-a8a30b1b0',
-    linkedinLabel: 'linkedin.com/in/onus-wong-pui-him',
+    linkedinUrl: 'https://www.linkedin.com/in/onuswong',
+    linkedinLabel: 'linkedin.com/in/onuswong',
   },
 
   overviewCamera: {
@@ -326,11 +326,6 @@ export const portfolioData: PortfolioData = {
           },
           logoFile: 'polyu.png',
           monogram: 'PolyU',
-          highlights: {
-            en: 'Custom PyTorch CNN (99.25% test accuracy on MNIST) and fine-tuned ResNet18 (93.63% test accuracy on Fashion-MNIST).',
-            'zh-HK':
-              '自訂 PyTorch CNN（MNIST 測試準確率 99.25%）及微調 ResNet18（Fashion-MNIST 測試準確率 93.63%）。',
-          },
         },
         {
           id: 'hkust',
@@ -348,11 +343,6 @@ export const portfolioData: PortfolioData = {
           },
           logoFile: 'hkust.png',
           monogram: 'HKUST',
-          highlights: {
-            en: "HKIE Best Final Year Project Award (2020) — Real-time Microplastics Detection; HKUST President's Cup Silver Award (2020).",
-            'zh-HK':
-              '香港工程師學會（HKIE）最佳畢業專題獎（2020）— 即時微塑膠檢測；香港科技大學校長盃銀獎（2020）。',
-          },
         },
         {
           id: 'hkcc',
