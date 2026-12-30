@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import {
   Award,
@@ -61,6 +61,16 @@ export const ZoneDrawer: React.FC<ZoneDrawerProps> = ({
   onClose,
   onNotify,
 }) => {
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
+
+  // Immediately reset drawer scroll position to top whenever zone, mode, or language changes
+  useEffect(() => {
+    const el = scrollContainerRef.current;
+    if (!el) return;
+    el.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
+    el.scrollTop = 0;
+  }, [zoneId, mode, language]);
+
   useEffect(() => {
     if (!zoneId || disableEscClose) return;
     const handleKeyDown = (e: KeyboardEvent) => {
@@ -621,6 +631,7 @@ export const ZoneDrawer: React.FC<ZoneDrawerProps> = ({
 
             {/* Scrollable Editorial Body */}
             <div
+              ref={scrollContainerRef}
               className={`flex-1 overflow-y-auto px-5 ${
                 isDark ? 'py-5 sm:px-6 sm:py-6' : 'py-4'
               }`}

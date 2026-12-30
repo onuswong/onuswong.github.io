@@ -60,7 +60,7 @@ export const ClassicView: React.FC<ClassicViewProps> = ({
 
   return (
     <main
-      className={`no-print min-h-screen pb-20 pt-32 transition-colors duration-300 sm:pt-24 ${
+      className={`no-print min-h-screen pb-20 pt-6 transition-colors duration-300 sm:pt-8 ${
         isDark
           ? 'bg-gradient-to-b from-slate-950 via-[#12162b] to-slate-950 text-slate-100'
           : 'bg-gradient-to-b from-slate-50 via-white to-slate-100/80 text-slate-900'

@@ -821,10 +821,63 @@ export const portfolioData: PortfolioData = {
 
   ui: {
     modes: {
-      work: { en: '09:00 Work', 'zh-HK': '09:00 工作模式' },
-      afterwork: { en: '18:30 After Work', 'zh-HK': '18:30 下班模式' },
-      workShort: { en: '09:00 Work', 'zh-HK': '09:00 工作' },
-      afterworkShort: { en: '18:30 After Work', 'zh-HK': '18:30 下班' },
+      work: { en: '09:00 Work & Impact', 'zh-HK': '09:00 專業實力' },
+      afterwork: { en: '18:30 Off-Duty Me', 'zh-HK': '18:30 收工真我' },
+      workShort: { en: '09:00 Work', 'zh-HK': '09:00 專業' },
+      afterworkShort: { en: '18:30 Off-Duty', 'zh-HK': '18:30 真我' },
+      onboardingHint: {
+        en: 'Switch to meet the person behind the code',
+        'zh-HK': '切換認識程式碼背後的我',
+      },
+    },
+    valueCard: {
+      role: {
+        en: 'Applied AI & Automation Engineer',
+        'zh-HK': '應用 AI 與自動化工程師',
+      },
+      mobileRoleShort: {
+        en: 'Applied AI',
+        'zh-HK': '應用 AI',
+      },
+      valueProposition: {
+        en: 'Turning enterprise bottlenecks into deployed Python RPA, Computer Vision, and local RAG systems.',
+        'zh-HK': '專注將企業流程痛點落地為 Python 自動化、電腦視覺與本地私有 AI 系統。',
+      },
+      proofPills: [
+        { en: '80+ hrs/mo Reclaimed', 'zh-HK': '月省 80+ 小時人力' },
+        { en: '4-Region ERP & IoT', 'zh-HK': '大中華區 ERP 與 IoT' },
+        { en: 'PolyU MSc (VC)', 'zh-HK': '理大資訊科技碩士' },
+      ],
+      primaryCta: {
+        en: 'Invite to Team / Contact',
+        'zh-HK': '邀請加入團隊 / 聯絡我',
+      },
+      secondaryCta: {
+        en: 'ATS PDF',
+        'zh-HK': 'ATS 履歷 PDF',
+      },
+      expandLabel: {
+        en: 'Expand profile summary',
+        'zh-HK': '展開簡介卡片',
+      },
+      collapseLabel: {
+        en: 'Collapse profile summary',
+        'zh-HK': '收起簡介卡片',
+      },
+    },
+    quickContact: {
+      modalTitle: {
+        en: 'Invite to Team / Contact',
+        'zh-HK': '邀請加入團隊 / 聯絡我',
+      },
+      availabilityBadge: {
+        en: 'Open to Full-Time AI / Python Roles in HK & Technical Chats',
+        'zh-HK': '開放香港全職 AI / Python 職位及技術交流',
+      },
+      copiedLabel: {
+        en: 'Copied!',
+        'zh-HK': '已複製！',
+      },
     },
     hud: {
       classicView: { en: 'Classic View', 'zh-HK': '經典履歷版' },

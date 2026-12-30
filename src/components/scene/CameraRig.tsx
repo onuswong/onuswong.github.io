@@ -15,12 +15,12 @@ interface CameraRigProps {
 
 const INITIAL_HOLD_SECONDS = 1.0; // Hold hero front framing for 1s after loading completes
 const SPEED_RAMP_SECONDS = 1.6; // Gentle ease-in from 0 to cruise speed
-const AUTO_ROTATE_SPEED_RAD_PER_SEC = 0.042; // Calm ~150s full 360° panoramic revolution
+const AUTO_ROTATE_SPEED_RAD_PER_SEC = 0.063; // 1.5x previous 0.042 rad/s (~100s full 360° panoramic revolution)
 
 /**
  * Automated panoramic CameraRig (manual drag/pan disabled for smooth lag-free viewing):
- * - Holds the initial hero framing cleanly for 2 seconds after loading finishes.
- * - Then gently eases into a slow, serene 360° panoramic rotation around the island.
+ * - Holds the initial hero framing cleanly for 1 second after loading finishes.
+ * - Then gently eases into a smooth 360° panoramic rotation around the island.
  * - Selecting any zone pauses rotation and glides smoothly to that zone's exact PRD focus framing.
  * - Scroll zoom remains safely clamped within [minDistance, maxDistance] and polar angle locked above water.
  */
@@ -191,6 +191,7 @@ export const CameraRig: React.FC<CameraRigProps> = ({
       enableDamping
       dampingFactor={0.08}
       enableRotate={false}
+      rotateSpeed={1.5}
       enablePan={false}
       enableZoom
       zoomSpeed={0.75}

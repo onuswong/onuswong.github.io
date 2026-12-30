@@ -7,6 +7,7 @@ import { TopBarHUD } from './components/hud/TopBarHUD';
 import { SceneCanvas } from './components/scene/SceneCanvas';
 import { AtsResumeModal } from './components/views/AtsResumeModal';
 import { ClassicView } from './components/views/ClassicView';
+import { QuickContactModal } from './components/views/QuickContactModal';
 import { ZoneDrawer } from './components/views/ZoneDrawer';
 import { getZoneById, portfolioData } from './data/portfolioData';
 import { AppMode, Language, ViewMode, ZoneId } from './types/portfolio';
@@ -22,6 +23,7 @@ export const App: React.FC = () => {
   const [resetSignal, setResetSignal] = useState(0);
   const [autoRotatePaused, setAutoRotatePaused] = useState(false);
   const [atsOpen, setAtsOpen] = useState(false);
+  const [quickContactOpen, setQuickContactOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   const [sceneProgress, setSceneProgress] = useState<number>(webglInfo.supported ? 15 : 0);
@@ -120,11 +122,13 @@ export const App: React.FC = () => {
         mode={mode}
         language={language}
         viewMode={viewMode}
+        selectedZone={selectedZone}
         webglSupported={webglInfo.supported}
         onModeChange={handleModeChange}
         onLanguageChange={setLanguage}
         onViewModeToggle={handleToggleViewMode}
         onOpenAtsModal={() => setAtsOpen(true)}
+        onOpenQuickContact={() => setQuickContactOpen(true)}
         onResetOverview={handleResetOverview}
       />
 
@@ -146,7 +150,7 @@ export const App: React.FC = () => {
             zoneId={selectedZone}
             mode={mode}
             language={language}
-            disableEscClose={atsOpen || lightboxIndex !== null}
+            disableEscClose={atsOpen || quickContactOpen || lightboxIndex !== null}
             onSelectZone={handleSelectZone}
             onOpenLightbox={setLightboxIndex}
             onClose={() => handleSelectZone(null)}
@@ -176,6 +180,14 @@ export const App: React.FC = () => {
         open={atsOpen}
         language={language}
         onClose={() => setAtsOpen(false)}
+        onNotify={handleNotify}
+      />
+
+      <QuickContactModal
+        open={quickContactOpen}
+        mode={mode}
+        language={language}
+        onClose={() => setQuickContactOpen(false)}
         onNotify={handleNotify}
       />
 

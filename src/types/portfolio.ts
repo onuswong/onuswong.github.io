@@ -158,6 +158,22 @@ export interface UICopy {
     afterwork: LocalizedText;
     workShort: LocalizedText;
     afterworkShort: LocalizedText;
+    onboardingHint: LocalizedText;
+  };
+  valueCard: {
+    role: LocalizedText;
+    mobileRoleShort: LocalizedText;
+    valueProposition: LocalizedText;
+    proofPills: LocalizedText[];
+    primaryCta: LocalizedText;
+    secondaryCta: LocalizedText;
+    expandLabel: LocalizedText;
+    collapseLabel: LocalizedText;
+  };
+  quickContact: {
+    modalTitle: LocalizedText;
+    availabilityBadge: LocalizedText;
+    copiedLabel: LocalizedText;
   };
   hud: {
     classicView: LocalizedText;
